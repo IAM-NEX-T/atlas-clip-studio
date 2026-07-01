@@ -1,0 +1,10 @@
+opencv-python
+pillow
+ffmpeg-python
+playwright
+pyside6
+loguru
+pyyaml
+openai
+python-dotenv
+requests
